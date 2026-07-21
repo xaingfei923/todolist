@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Step 4 - 完整版</title>
+  <link rel="stylesheet" href="step.css">
+</head>
+
+<body>
+  <div class="all">
+    <div class="head-list">📝 待办事项</div>
+    <div class="head-step">Step 4: 完整版</div>
+    <div class="input-row">
+      <input type="text" id="todo-input" placeholder="输入待办事项，按回车添加" maxlength="100">
+      <button class="button">添加 </button>
+    </div>
+    <div class="filter-row">
+      <button id="btn-all" class="filter-btn active">全部</button>
+      <button id="btn-active" class="filter-btn">未完成</button>
+      <button id="btn-completed" class="filter-btn">已完成</button>
+    </div>
+
+    <div id="listWrap"></div>
+
+    <div class="last">
+      <span id="count-text">还剩 0 条未完成</span>
+      <button id="clear-btn" class="clear-btn">清除已完成</button>
+    </div>
+  </div>
+
+  <script src="step.js"></script>
+</body>
+
+</html>
